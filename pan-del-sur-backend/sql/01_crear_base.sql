@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS `pan_del_sur`
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_0900_ai_ci;
+
+CREATE USER IF NOT EXISTS 'pan_del_sur_app'@'localhost'
+    IDENTIFIED BY 'CAMBIA_ESTA_CONTRASENA_ANTES_DE_EJECUTAR';
+
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES
+    ON `pan_del_sur`.* TO 'pan_del_sur_app'@'localhost';
